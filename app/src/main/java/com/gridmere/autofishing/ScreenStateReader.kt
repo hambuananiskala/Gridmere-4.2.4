@@ -76,7 +76,7 @@ class ScreenStateReader {
                             val day = Regex("(?i)(day|hari)[ :]*[0-9]+").containsMatchIn(hudText)
                             val fishingTitle = lines.filter {
                                 val b = it.boundingBox
-                                b != null && b.centerX() in (w * .25f)..(w * .75f) && b.centerY() < h * .12f
+                               b != null && b.centerX().toFloat() in (w * .25f)..(w * .75f) && b.centerY() < h * .12f
                             }.joinToString(" ") { it.text.lowercase(Locale.ROOT) }
                                 .replace(Regex("[^a-z ]"), " ").replace(Regex(" +"), " ")
                             latest = when {
