@@ -1,0 +1,1 @@
+4.2.4 source only. Android SDK unavailable; not compiled or tested on device. Static source checks only.
